@@ -110,7 +110,7 @@
 | 📈 | **Macquarie University Specialization** | Completed the **Data Analysis and Visualization Specialization** on Coursera, covering three Excel-based data analysis and visualization courses |
 | 🏅 | **SoloLearn Certified** | Python Basic & Python Intermediate certifications |
 | 📓 | **FreeCodeCamp Python Labs** | Caesar Cipher · Budget App · Tower of Hanoi · Polygon Calculator & more |
-| 🌐 | **GitHub Portfolio** | 8+ public repositories &mdash; [hasanmd-08](https://github.com/hasanmd-08) |
+| 🌐 | **GitHub Portfolio** | 10+ public repositories &mdash; [hasanmd-08](https://github.com/hasanmd-08) |
 
 </div>
 
