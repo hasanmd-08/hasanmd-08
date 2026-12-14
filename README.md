@@ -54,7 +54,7 @@
 ## 💼 Work Experience
 
 <details open>
-<summary><b>🤖 SmartED Innovations &mdash; Machine Learning Trainee &nbsp;|&nbsp; Oct 2026 &ndash; Present &nbsp;|&nbsp; India</b></summary>
+<summary><b>🤖 SmartED Innovations &mdash; Machine Learning Trainee &nbsp;|&nbsp; Oct 2026 &ndash; Dec 2026 &nbsp;|&nbsp; India</b></summary>
 
 <br/>
 
